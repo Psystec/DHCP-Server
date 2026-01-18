@@ -13,7 +13,9 @@ namespace DHCP_Server
     {
         static async Task Main(string[] args)
         {
-            Console.WriteLine("=== Advanced DHCP Server ===\n");
+            Console.WriteLine("=== Advanced DHCP Server by Psystec ===");
+            Console.WriteLine("https://github.com/Psystec/DHCP-Server\n");
+
 
             var config = Config.ConfigLoader.Load();
 
